@@ -575,22 +575,6 @@ section { position: relative; }
   z-index: 1;
 }
 
-.service-icon {
-  width: 56px;
-  height: 56px;
-  min-width: 56px;
-  min-height: 56px;
-  background: var(--off-white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 20px;
-  border-left: 3px solid var(--green);
-  flex-shrink: 0;
-  overflow: hidden;
-}
-
-.service-icon svg { width: 26px; height: 26px; }
 
 .service-card h3 {
   font-family: var(--font-display);
