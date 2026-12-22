@@ -1,0 +1,25 @@
+# Redirect www to non-www (permanent 301)
+https://www.gatcombeindustrialroofing.com/* https://gatcombeindustrialroofing.com/:splat 301!
+
+# Redirect .html URLs to clean versions (permanent 301)
+/index.html                                    /                                              301
+/services/asbestos-strip-resheeting.html       /services/asbestos-strip-resheeting            301
+/services/over-cladding.html                   /services/over-cladding                        301
+/services/rooflight-replacement.html           /services/rooflight-replacement                301
+/services/gutter-lining.html                   /services/gutter-lining                        301
+/services/gutter-inspections.html              /services/gutter-inspections                   301
+/services/building-maintenance.html            /services/building-maintenance                 301
+/locations/portsmouth.html                     /locations/portsmouth                          301
+/locations/southampton.html                    /locations/southampton                         301
+/locations/london.html                         /locations/london                              301
+/locations/brighton.html                       /locations/brighton                            301
+/locations/bournemouth.html                    /locations/bournemouth                         301
+/locations/guildford.html                      /locations/guildford                           301
+/locations/basingstoke.html                    /locations/basingstoke                         301
+/locations/reading.html                        /locations/reading                             301
+/locations/crawley.html                        /locations/crawley                             301
+/locations/salisbury.html                      /locations/salisbury                           301
+/locations/chichester.html                     /locations/chichester                          301
+/locations/worthing.html                       /locations/worthing                            301
+/locations/winchester.html                     /locations/winchester                          301
+/locations/farnham.html                        /locations/farnham                             301
